@@ -8,7 +8,7 @@ import lombok.EqualsAndHashCode;
 @EqualsAndHashCode(of = { "email" })
 public class User {
     private Long id;
-    private String username;
+    private String userName;
     private String email;
     private String password;
     private Instant registrationDate;
